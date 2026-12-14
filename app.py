@@ -10,6 +10,8 @@ SLOT=BoundedSemaphore(1)
 
 
 class Demo(BaseHTTPRequestHandler):
+    timeout=8
+
     def log_message(self, *_):
         pass
 
@@ -34,15 +36,23 @@ class Demo(BaseHTTPRequestHandler):
         self.send(html.replace('data-mode="replay"',f'data-mode="{mode}"',1).encode(),200,"text/html")
 
     def do_POST(self):
+        # Sur Windows, fermer la socket avec le corps encore en transit peut
+        # interrompre la réponse d'erreur. Lire au plus la limite + un octet.
+        try:
+            n=int(self.headers.get('Content-Length',0))
+            if n<=0 or 'Transfer-Encoding' in self.headers:
+                raise ValueError
+            body=self.rfile.read(min(n,2049))
+            if n>2048 or len(body)!=n:
+                raise ValueError
+        except (ValueError,TypeError,TimeoutError):
+            return self.send(b'{}',400)
         if self.path!='/ask' or not self.valid_host() or self.headers.get('Origin')!='http://'+self.server.hostport:
             return self.send(b'{}',403)
         if self.headers.get_content_type()!='application/json':
             return self.send(b'{}',415)
         try:
-            n=int(self.headers.get('Content-Length',0))
-            if not 0<n<=2048:
-                raise ValueError
-            item=json.loads(self.rfile.read(n))
+            item=json.loads(body)
             cid,q=item['case_id'],item['query']
             if cid not in CASES or not isinstance(q,str) or not 3<=len(q.strip())<=260:
                 raise ValueError
