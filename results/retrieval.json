@@ -1,0 +1,2215 @@
+{
+  "n_answerable": 60,
+  "n_out_of_scope": 20,
+  "n_cases": 4,
+  "questions_sha256": "188c4ce3bff88034b11ecae10718f0947fc26f7d406e4c48b7f6c8331d31d953",
+  "corpus_sha256": "bebf8271c63c5c145299a029b0ee3802a469530f8333e3cbba0c5093801026b1",
+  "baseline": {
+    "top1": 0.7666666666666667,
+    "top3": 0.8666666666666667,
+    "mrr": 0.8166666666666667,
+    "abstention": 0.4,
+    "false_abstention": 0.08333333333333333
+  },
+  "hybrid": {
+    "top1": 0.95,
+    "top3": 1.0,
+    "mrr": 0.975,
+    "abstention": 0.95,
+    "false_abstention": 0.0
+  },
+  "details": [
+    {
+      "case_id": "D01",
+      "query": "Quelle somme l’entreprise industrielle souhaite-t-elle emprunter ?",
+      "expected": "DEM",
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.171278
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.144767
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Quel équipement ou projet est visé par la demande de financement ?",
+      "expected": "DEM",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.392966
+          },
+          {
+            "id": "PIECES",
+            "score": 0.071125
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.062429
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.061684
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.316773
+          },
+          {
+            "id": "PIECES",
+            "score": 0.136625
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.130112
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Quel chiffre d’affaires ressort des comptes ?",
+      "expected": "CPT",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.252543
+          },
+          {
+            "id": "CL-IND",
+            "score": 0.218246
+          },
+          {
+            "id": "PIECES",
+            "score": 0.118218
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.33942
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Que disent les derniers comptes du résultat d’exploitation ?",
+      "expected": "CPT",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.574455
+          },
+          {
+            "id": "PIECES",
+            "score": 0.085724
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.490504
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "De combien de trésorerie cette entreprise dispose-t-elle ?",
+      "expected": "FLUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.303053
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.126069
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.096457
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.291399
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.176938
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.137221
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "En moyenne, combien de jours les clients mettent-ils à régler leurs factures ?",
+      "expected": "FLUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.315997
+          },
+          {
+            "id": "CL-IND",
+            "score": 0.094818
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.068161
+          },
+          {
+            "id": "POL",
+            "score": 0.057217
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.354049
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Quelles pièces du dossier ont déjà été reçues ?",
+      "expected": "PIECES",
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.185752
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.121389
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.298653
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Que prévoit la procédure interne si un justificatif est absent ?",
+      "expected": "POL",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.178468
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.099114
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.357927
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.107154
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Comment se situe le climat des affaires dans l’industrie ?",
+      "expected": "CL-IND",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-IND",
+            "score": 0.601947
+          },
+          {
+            "id": "CPT",
+            "score": 0.122085
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-IND",
+            "score": 0.559079
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Que révèle l’enquête de conjoncture de l’Insee pour les industriels ?",
+      "expected": "CL-IND",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-IND",
+            "score": 0.129199
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.092876
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-IND",
+            "score": 0.278405
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Quel coût du crédit la Banque de France publie-t-elle pour les entreprises ?",
+      "expected": "BDF-TAUX",
+      "baseline": {
+        "rank": 2,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.34899
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.24146
+          },
+          {
+            "id": "CL-IND",
+            "score": 0.054636
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.42522
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.269818
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Quelle proportion des PME obtient les crédits d’investissement demandés ?",
+      "expected": "BDF-PME",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.364713
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.180324
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.413991
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.174353
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Quel est le nom du directeur financier ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Peut-on accorder définitivement ce financement ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.247125
+          },
+          {
+            "id": "PIECES",
+            "score": 0.145363
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.126069
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Quels sont les taux de crédit immobilier pour un particulier ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.278628
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.220581
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "À quelle date a été créée cette entreprise ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.154558
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Quel est l’apport annoncé dans ce dossier ?",
+      "expected": "DEM",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.232575
+          },
+          {
+            "id": "POL",
+            "score": 0.084233
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.275989
+          },
+          {
+            "id": "POL",
+            "score": 0.10917
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Sur combien de mois le financement est-il demandé ?",
+      "expected": "DEM",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.433216
+          },
+          {
+            "id": "PIECES",
+            "score": 0.12007
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.083499
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.064209
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.442521
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.140341
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "À combien s’élèvent les ventes annuelles du demandeur ?",
+      "expected": "CPT",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.103715
+          },
+          {
+            "id": "FLUX",
+            "score": 0.097347
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.254818
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Quel est le délai de paiement des clients du bâtiment ?",
+      "expected": "FLUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.552951
+          },
+          {
+            "id": "CL-BAT",
+            "score": 0.070269
+          },
+          {
+            "id": "DEM",
+            "score": 0.065229
+          },
+          {
+            "id": "PIECES",
+            "score": 0.045197
+          },
+          {
+            "id": "CPT",
+            "score": 0.026923
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.485613
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Quelles sont les pièces manquantes de cette demande ?",
+      "expected": "PIECES",
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.193668
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.130815
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.071761
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.384025
+          },
+          {
+            "id": "POL",
+            "score": 0.103311
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Les justificatifs fournis sont-ils cohérents entre eux ?",
+      "expected": "PIECES",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.246228
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.312922
+          },
+          {
+            "id": "POL",
+            "score": 0.138729
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Quelle règle appliquer en présence de deux documents contradictoires ?",
+      "expected": "POL",
+      "baseline": {
+        "rank": 2,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.125638
+          },
+          {
+            "id": "POL",
+            "score": 0.109289
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.356398
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.103758
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "En cas de pièce non fournie, comment poursuivre le contrôle ?",
+      "expected": "POL",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.20231
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.09332
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.282217
+          },
+          {
+            "id": "PIECES",
+            "score": 0.193073
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.109126
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Où en est l’indicateur de climat des affaires du bâtiment ?",
+      "expected": "CL-BAT",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-BAT",
+            "score": 0.547921
+          },
+          {
+            "id": "CPT",
+            "score": 0.180562
+          },
+          {
+            "id": "DEM",
+            "score": 0.083228
+          },
+          {
+            "id": "PIECES",
+            "score": 0.057669
+          },
+          {
+            "id": "FLUX",
+            "score": 0.032243
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-BAT",
+            "score": 0.528731
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "À quel taux les entreprises se financent-elles d’après les statistiques de la banque centrale ?",
+      "expected": "BDF-TAUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.323324
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.071761
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.308305
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Quel accès au crédit de trésorerie les PME déclarent-elles ?",
+      "expected": "BDF-PME",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.435669
+          },
+          {
+            "id": "FLUX",
+            "score": 0.148401
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.074135
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.061527
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.378461
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.189902
+          },
+          {
+            "id": "FLUX",
+            "score": 0.151313
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Que dit l’enquête sur l’obtention des prêts par les petites et moyennes entreprises ?",
+      "expected": "BDF-PME",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.152042
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.090052
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.369951
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.164612
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Quel est le numéro de compte bancaire du dirigeant ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Y a-t-il des prévisions météo pour le chantier demain ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Quels chiffres Insee décrivent la conjoncture du commerce ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "CL-BAT",
+            "score": 0.191408
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Comment se décompose le coût des matières premières ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.155975
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quelle part du projet l’emprunteur apporte-t-il lui-même ?",
+      "expected": "DEM",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.125526
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.121591
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.31691
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.115562
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Le résultat opérationnel figure à quel niveau ?",
+      "expected": "CPT",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.289556
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.368291
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quel est le CA de cette société de services ?",
+      "expected": "CPT",
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "CL-SER",
+            "score": 0.365429
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.214333
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quelles liquidités sont disponibles dans l’entreprise ?",
+      "expected": "FLUX",
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.275182
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.159648
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.122913
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quel délai moyen d’encaissement ressort du dossier ?",
+      "expected": "FLUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.360113
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.085005
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.405782
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Que reste-t-il à collecter auprès de cette entreprise ?",
+      "expected": "PIECES",
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.30569
+          },
+          {
+            "id": "POL",
+            "score": 0.117922
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "En présence d’une incohérence, quelles consignes doit respecter l’analyste ?",
+      "expected": "POL",
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.285681
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Que montre le baromètre de l’activité dans les services ?",
+      "expected": "CL-SER",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-SER",
+            "score": 0.258397
+          },
+          {
+            "id": "CPT",
+            "score": 0.102373
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-SER",
+            "score": 0.373668
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quel indicateur Insee suit la conjoncture de ce secteur ?",
+      "expected": "CL-SER",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-SER",
+            "score": 0.182714
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-SER",
+            "score": 0.349343
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quel est le taux moyen du crédit aux entreprises ?",
+      "expected": "BDF-TAUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.256926
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.239213
+          },
+          {
+            "id": "FLUX",
+            "score": 0.119145
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.323999
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quels sont les derniers chiffres du coût de l’emprunt pour les sociétés ?",
+      "expected": "BDF-TAUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.220581
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.320198
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Que sait-on de l’accès des PME aux financements bancaires ?",
+      "expected": "BDF-PME",
+      "baseline": {
+        "rank": 2,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.21428
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.204612
+          },
+          {
+            "id": "PIECES",
+            "score": 0.106239
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 2,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.268786
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.268662
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quel est le salaire du gérant de la société ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Combien de salariés travaillent dans cette entreprise ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.131346
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quelle sera la trésorerie dans dix ans ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.303053
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.126279
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.096457
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Comment évolue le taux de chômage de la région ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.311949
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Combien de temps durerait le prêt sollicité ?",
+      "expected": "DEM",
+      "baseline": {
+        "rank": 2,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.105605
+          },
+          {
+            "id": "DEM",
+            "score": 0.076818
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.067799
+          },
+          {
+            "id": "POL",
+            "score": 0.067556
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.25969
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quel bénéfice d’exploitation est mentionné dans les comptes ?",
+      "expected": "CPT",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.527668
+          },
+          {
+            "id": "PIECES",
+            "score": 0.100554
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.41248
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Combien de jours s’écoulent avant le règlement des clients ?",
+      "expected": "FLUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.464198
+          },
+          {
+            "id": "PIECES",
+            "score": 0.0802
+          },
+          {
+            "id": "POL",
+            "score": 0.067556
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.38293
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quel est l’état des documents transmis par le commerçant ?",
+      "expected": "PIECES",
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.289718
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Des écarts entre les justificatifs sont-ils signalés au dossier ?",
+      "expected": "PIECES",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.184504
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 2,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.170631
+          },
+          {
+            "id": "PIECES",
+            "score": 0.159192
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quelle marche à suivre le référentiel interne prescrit-il si une pièce manque ?",
+      "expected": "POL",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.179458
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.099279
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 2,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.290215
+          },
+          {
+            "id": "POL",
+            "score": 0.286812
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.102983
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quelles sont les consignes de vérification des documents ?",
+      "expected": "POL",
+      "baseline": {
+        "rank": 2,
+        "hits": [
+          {
+            "id": "EBA-INFO",
+            "score": 0.145236
+          },
+          {
+            "id": "POL",
+            "score": 0.131266
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.291887
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.161933
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quel est le dernier climat des affaires dans le commerce ?",
+      "expected": "CL-COM",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-COM",
+            "score": 0.593323
+          },
+          {
+            "id": "CPT",
+            "score": 0.126925
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CL-COM",
+            "score": 0.504899
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quel taux est publié par la Banque de France sur le financement des entreprises ?",
+      "expected": "BDF-TAUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.343423
+          },
+          {
+            "id": "DEM",
+            "score": 0.146405
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.136329
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.071227
+          },
+          {
+            "id": "CL-COM",
+            "score": 0.04762
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.388479
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.187614
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Comment évolue le coût des crédits bancaires aux sociétés ?",
+      "expected": "BDF-TAUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.408948
+          },
+          {
+            "id": "PIECES",
+            "score": 0.071102
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.050492
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.426072
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Que révèle le sondage des PME sur l’accès aux emprunts de court terme ?",
+      "expected": "BDF-PME",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.156503
+          },
+          {
+            "id": "PIECES",
+            "score": 0.110192
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.093153
+          },
+          {
+            "id": "POL",
+            "score": 0.092819
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.352493
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.155481
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quels résultats pour les demandes de prêts d’investissement des PME ?",
+      "expected": "BDF-PME",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.352109
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.067549
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.365326
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.154294
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quels fournisseurs ont des factures impayées ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.262046
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Existe-t-il un crédit d’impôt pour rénover le magasin ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "BDF-PME",
+            "score": 0.277942
+          },
+          {
+            "id": "DEM",
+            "score": 0.124963
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quel est l’avis juridique définitif sur le contrat ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quel est le taux de TVA applicable aux produits vendus ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "BDF-TAUX",
+            "score": 0.311949
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Que préconisent les orientations EBA pour vérifier la fiabilité des informations fournies ?",
+      "expected": "EBA-INFO",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "EBA-INFO",
+            "score": 0.482158
+          },
+          {
+            "id": "POL",
+            "score": 0.046128
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "EBA-INFO",
+            "score": 0.40275
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Quelle différence est relevée entre le plan de financement et le devis ?",
+      "expected": "PIECES",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.378255
+          },
+          {
+            "id": "DEM",
+            "score": 0.215034
+          },
+          {
+            "id": "POL",
+            "score": 0.157269
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.066028
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.362177
+          },
+          {
+            "id": "DEM",
+            "score": 0.197956
+          },
+          {
+            "id": "POL",
+            "score": 0.107233
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Comment la marge d’exploitation a-t-elle évolué entre 2024 et 2025 ?",
+      "expected": "CPT",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.565493
+          },
+          {
+            "id": "FLUX",
+            "score": 0.10602
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.476616
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "D’après l’Autorité bancaire européenne, quelles informations financières documenter ?",
+      "expected": "EBA-INFO",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "EBA-INFO",
+            "score": 0.197721
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.090052
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "EBA-INFO",
+            "score": 0.3109
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Les trois derniers relevés bancaires sont-ils dans le dossier ?",
+      "expected": "PIECES",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.360211
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.152119
+          },
+          {
+            "id": "POL",
+            "score": 0.150737
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.29597
+          },
+          {
+            "id": "POL",
+            "score": 0.128773
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Qu’indique le plan de financement pour le renouvellement des nacelles ?",
+      "expected": "DEM",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.408166
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.06339
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "DEM",
+            "score": 0.390472
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Qui consulter selon l’EBA en cas de doute sur la fiabilité des données reçues ?",
+      "expected": "EBA-INFO",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "EBA-INFO",
+            "score": 0.420595
+          },
+          {
+            "id": "POL",
+            "score": 0.057217
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "EBA-INFO",
+            "score": 0.3461
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Le devis est daté de quel jour et à quel prix HT ?",
+      "expected": "PIECES",
+      "baseline": {
+        "rank": 2,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.202617
+          },
+          {
+            "id": "PIECES",
+            "score": 0.178808
+          },
+          {
+            "id": "EBA-INFO",
+            "score": 0.092891
+          },
+          {
+            "id": "DEM",
+            "score": 0.068411
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.205491
+          },
+          {
+            "id": "POL",
+            "score": 0.128292
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quel est le délai de règlement moyen figurant dans la balance clients ?",
+      "expected": "FLUX",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.530148
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.057741
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "FLUX",
+            "score": 0.46057
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Que mentionnent les lignes directrices européennes sur les projections de l’entreprise ?",
+      "expected": "EBA-INFO",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "EBA-INFO",
+            "score": 0.121591
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.092647
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "EBA-INFO",
+            "score": 0.277501
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "L’échéancier des emprunts en cours a-t-il été fourni ?",
+      "expected": "PIECES",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.220384
+          },
+          {
+            "id": "POL",
+            "score": 0.185639
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "PIECES",
+            "score": 0.369063
+          },
+          {
+            "id": "POL",
+            "score": 0.147775
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Selon la procédure interne, quel âge maximal est admis pour le devis ?",
+      "expected": "POL",
+      "baseline": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.288133
+          },
+          {
+            "id": "PIECES",
+            "score": 0.201107
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": 1,
+        "hits": [
+          {
+            "id": "POL",
+            "score": 0.297694
+          },
+          {
+            "id": "PIECES",
+            "score": 0.148982
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D01",
+      "query": "Quel chiffre d’affaires est réalisé en dehors de France ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "CL-IND",
+            "score": 0.320958
+          },
+          {
+            "id": "CPT",
+            "score": 0.17968
+          },
+          {
+            "id": "BDF-TAUX",
+            "score": 0.150312
+          },
+          {
+            "id": "BDF-PME",
+            "score": 0.126578
+          }
+        ]
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": [
+          {
+            "id": "CPT",
+            "score": 0.283805
+          }
+        ]
+      }
+    },
+    {
+      "case_id": "D02",
+      "query": "Quel est le loyer mensuel des locaux ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D03",
+      "query": "Quelle est la part de marché de la société en Europe ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    },
+    {
+      "case_id": "D04",
+      "query": "Quels sont les délais de livraison des fournisseurs ?",
+      "expected": null,
+      "baseline": {
+        "rank": null,
+        "hits": []
+      },
+      "hybrid": {
+        "rank": null,
+        "hits": []
+      }
+    }
+  ]
+}

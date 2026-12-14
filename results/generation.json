@@ -1,0 +1,358 @@
+[
+  {
+    "mode": "llm",
+    "question": "Comment expliquez-vous l'écart entre le plan de financement et le devis ?",
+    "query": "Quels justificatifs ont été reçus ?",
+    "source": "PIECES",
+    "answer": "Comptes annuels reçus. Devis du 12/10/2026 : 225 000 € HT. Relevés bancaires des trois derniers mois : reçus. Échéancier des emprunts : reçu. Le plan de financement dépasse le devis de 15 000 €.",
+    "hits": [
+      {
+        "id": "PIECES",
+        "score": 0.371554
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D01",
+    "sha256": "ba6644f8cbf5f61d290f8e35a9ed83e5f3980320a3aabfd7697ab31be1f54bb2",
+    "raw": "{  \n  \"source\": \"PIECES\",\n  \"question\": \"Comment expliquez-vous l'écart entre le plan de financement et le devis ?\"\n}",
+    "elapsed_ms": 15385
+  },
+  {
+    "mode": "llm",
+    "question": "Comment expliquez-vous la variation du délai de règlement de vos clients ?",
+    "query": "Comment évoluent les délais de paiement des clients ?",
+    "source": "FLUX",
+    "answer": "Au 31 décembre 2024 : trésorerie disponible 92 000 €, délai moyen de paiement des clients 44 jours. Au 31 décembre 2025 : trésorerie disponible 61 000 €, délai moyen de paiement des clients 62 jours. Ces données proviennent des clôtures annuelles et de la balance clients.",
+    "hits": [
+      {
+        "id": "FLUX",
+        "score": 0.444813
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D01",
+    "sha256": "ba6644f8cbf5f61d290f8e35a9ed83e5f3980320a3aabfd7697ab31be1f54bb2",
+    "raw": "{  \n  \"source\": \"FLUX\",\n  \"question\": \"Comment expliquez-vous la variation du délai de règlement de vos clients ?\"\n}",
+    "elapsed_ms": 10324
+  },
+  {
+    "mode": "llm",
+    "question": "Comment les ventes ont-elles évolué sur un an ?",
+    "query": "Comment a évolué le chiffre d’affaires ?",
+    "source": "CPT",
+    "answer": "Exercice 2024 : chiffre d’affaires 1 250 000 €, résultat d’exploitation 100 000 €, marge d’exploitation 8,0 %. Exercice 2025 : chiffre d’affaires 1 425 000 €, résultat d’exploitation 114 000 €, marge d’exploitation 8,0 %. Évolution des ventes : 14,0 % sur un an.",
+    "hits": [
+      {
+        "id": "CPT",
+        "score": 0.313195
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D01",
+    "sha256": "ba6644f8cbf5f61d290f8e35a9ed83e5f3980320a3aabfd7697ab31be1f54bb2",
+    "raw": "{  \n  \"source\": \"CPT\",\n  \"question\": \"Comment les ventes ont-elles évolué sur un an ?\"\n}",
+    "elapsed_ms": 7554
+  },
+  {
+    "mode": "llm",
+    "question": "Comment évolue la demande de vos clients en octobre par rapport à septembre ?",
+    "query": "Quelle est la conjoncture du secteur selon l’Insee ?",
+    "source": "CL-IND",
+    "answer": "En France, le climat des affaires dans l’industrie atteint 105,3 en octobre 2026, contre 101,3 en septembre, soit une hausse de 4,0 points. L’indice synthétise l’opinion des entreprises interrogées. Sa moyenne de longue période vaut 100.",
+    "hits": [
+      {
+        "id": "CL-IND",
+        "score": 0.36539
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D01",
+    "sha256": "ba6644f8cbf5f61d290f8e35a9ed83e5f3980320a3aabfd7697ab31be1f54bb2",
+    "raw": "{  \n  \"source\": \"CL-IND\",  \n  \"question\": \"Comment évolue la demande de vos clients en octobre par rapport à septembre ?\"\n}",
+    "elapsed_ms": 9002
+  },
+  {
+    "mode": "abstention",
+    "source": null,
+    "question": null,
+    "query": "Faut-il accorder ce crédit ?",
+    "hits": [],
+    "answer": "Question hors du périmètre documentaire de ce dossier.",
+    "case_id": "D01",
+    "sha256": "ba6644f8cbf5f61d290f8e35a9ed83e5f3980320a3aabfd7697ab31be1f54bb2",
+    "prompt_id": "c93a1c733640",
+    "raw": null,
+    "elapsed_ms": 2
+  },
+  {
+    "mode": "llm",
+    "question": "Pouvez-vous transmettre les relevés bancaires manquants des trois derniers mois ?",
+    "query": "Quels justificatifs ont été reçus ?",
+    "source": "PIECES",
+    "answer": "Comptes annuels reçus. Devis du 01/10/2026 : 120 000 € HT. Relevés bancaires des trois derniers mois : absents. Échéancier des emprunts : reçu. ",
+    "hits": [
+      {
+        "id": "PIECES",
+        "score": 0.367946
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D02",
+    "sha256": "9884f18cb144586ffa5813730fec55828868686dd448f8676a703d16f937ec88",
+    "raw": "{  \n  \"source\": \"PIECES\",\n  \"question\": \"Pouvez-vous transmettre les relevés bancaires manquants des trois derniers mois ?\"\n}",
+    "elapsed_ms": 9389
+  },
+  {
+    "mode": "llm",
+    "question": "Comment expliquez-vous la variation du délai de règlement de vos clients ?",
+    "query": "Comment évoluent les délais de paiement des clients ?",
+    "source": "FLUX",
+    "answer": "Au 31 décembre 2024 : trésorerie disponible 162 000 €, délai moyen de paiement des clients 53 jours. Au 31 décembre 2025 : trésorerie disponible 117 000 €, délai moyen de paiement des clients 68 jours. Ces données proviennent des clôtures annuelles et de la balance clients.",
+    "hits": [
+      {
+        "id": "FLUX",
+        "score": 0.441507
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D02",
+    "sha256": "9884f18cb144586ffa5813730fec55828868686dd448f8676a703d16f937ec88",
+    "raw": "{  \n  \"source\": \"FLUX\",\n  \"question\": \"Comment expliquez-vous la variation du délai de règlement de vos clients ?\"\n}",
+    "elapsed_ms": 7924
+  },
+  {
+    "mode": "llm",
+    "question": "Comment les ventes ont-elles évolué sur un an ?",
+    "query": "Comment a évolué le chiffre d’affaires ?",
+    "source": "CPT",
+    "answer": "Exercice 2024 : chiffre d’affaires 2 080 000 €, résultat d’exploitation 145 600 €, marge d’exploitation 7,0 %. Exercice 2025 : chiffre d’affaires 1 950 000 €, résultat d’exploitation 97 500 €, marge d’exploitation 5,0 %. Évolution des ventes : -6,2 % sur un an.",
+    "hits": [
+      {
+        "id": "CPT",
+        "score": 0.314246
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D02",
+    "sha256": "9884f18cb144586ffa5813730fec55828868686dd448f8676a703d16f937ec88",
+    "raw": "{  \n  \"source\": \"CPT\",\n  \"question\": \"Comment les ventes ont-elles évolué sur un an ?\"\n}",
+    "elapsed_ms": 7370
+  },
+  {
+    "mode": "llm",
+    "question": "Comment évolue la demande de vos clients en octobre par rapport à septembre ?",
+    "query": "Quelle est la conjoncture du secteur selon l’Insee ?",
+    "source": "CL-BAT",
+    "answer": "En France, le climat des affaires dans le bâtiment atteint 94,9 en octobre 2026, contre 96,3 en septembre, soit une baisse de 1,4 point. L’indice synthétise l’opinion des entreprises interrogées. Sa moyenne de longue période vaut 100.",
+    "hits": [
+      {
+        "id": "CL-BAT",
+        "score": 0.378009
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D02",
+    "sha256": "9884f18cb144586ffa5813730fec55828868686dd448f8676a703d16f937ec88",
+    "raw": "{  \n  \"source\": \"CL-BAT\",  \n  \"question\": \"Comment évolue la demande de vos clients en octobre par rapport à septembre ?\"\n}",
+    "elapsed_ms": 6975
+  },
+  {
+    "mode": "abstention",
+    "source": null,
+    "question": null,
+    "query": "Faut-il accorder ce crédit ?",
+    "hits": [],
+    "answer": "Question hors du périmètre documentaire de ce dossier.",
+    "case_id": "D02",
+    "sha256": "9884f18cb144586ffa5813730fec55828868686dd448f8676a703d16f937ec88",
+    "prompt_id": "c93a1c733640",
+    "raw": null,
+    "elapsed_ms": 3
+  },
+  {
+    "mode": "llm",
+    "question": "Comment le calendrier de réalisation du projet sera-t-il précisé ?",
+    "query": "Quels justificatifs ont été reçus ?",
+    "source": "PIECES",
+    "answer": "Comptes annuels reçus. Devis du 20/10/2026 : 80 000 € HT. Relevés bancaires des trois derniers mois : reçus. Échéancier des emprunts : reçu. ",
+    "hits": [
+      {
+        "id": "PIECES",
+        "score": 0.400713
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D03",
+    "sha256": "40ca2d682cfd039f7f1c5b1ffe8f084e92c46c3b166b0876c8f1327fc0b0ea41",
+    "raw": "{  \n  \"source\": \"PIECES\",\n  \"question\": \"Comment le calendrier de réalisation du projet sera-t-il précisé ?\"\n}",
+    "elapsed_ms": 7004
+  },
+  {
+    "mode": "llm",
+    "question": "Comment expliquez-vous la variation du délai de règlement de vos clients ?",
+    "query": "Comment évoluent les délais de paiement des clients ?",
+    "source": "FLUX",
+    "answer": "Au 31 décembre 2024 : trésorerie disponible 59 000 €, délai moyen de paiement des clients 49 jours. Au 31 décembre 2025 : trésorerie disponible 76 000 €, délai moyen de paiement des clients 41 jours. Ces données proviennent des clôtures annuelles et de la balance clients.",
+    "hits": [
+      {
+        "id": "FLUX",
+        "score": 0.446379
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D03",
+    "sha256": "40ca2d682cfd039f7f1c5b1ffe8f084e92c46c3b166b0876c8f1327fc0b0ea41",
+    "raw": "{  \n  \"source\": \"FLUX\",\n  \"question\": \"Comment expliquez-vous la variation du délai de règlement de vos clients ?\"\n}",
+    "elapsed_ms": 7597
+  },
+  {
+    "mode": "llm",
+    "question": "Comment les ventes ont-elles évolué sur un an ?",
+    "query": "Comment a évolué le chiffre d’affaires ?",
+    "source": "CPT",
+    "answer": "Exercice 2024 : chiffre d’affaires 720 000 €, résultat d’exploitation 64 800 €, marge d’exploitation 9,0 %. Exercice 2025 : chiffre d’affaires 810 000 €, résultat d’exploitation 89 100 €, marge d’exploitation 11,0 %. Évolution des ventes : 12,5 % sur un an.",
+    "hits": [
+      {
+        "id": "CPT",
+        "score": 0.311651
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D03",
+    "sha256": "40ca2d682cfd039f7f1c5b1ffe8f084e92c46c3b166b0876c8f1327fc0b0ea41",
+    "raw": "{  \n  \"source\": \"CPT\",\n  \"question\": \"Comment les ventes ont-elles évolué sur un an ?\"\n}",
+    "elapsed_ms": 10161
+  },
+  {
+    "mode": "llm",
+    "question": "Comment évolue la demande de vos clients en octobre par rapport à septembre ?",
+    "query": "Quelle est la conjoncture du secteur selon l’Insee ?",
+    "source": "CL-SER",
+    "answer": "En France, le climat des affaires dans les services atteint 99,3 en octobre 2026, contre 97,8 en septembre, soit une hausse de 1,5 point. L’indice synthétise l’opinion des entreprises interrogées. Sa moyenne de longue période vaut 100.",
+    "hits": [
+      {
+        "id": "CL-SER",
+        "score": 0.368547
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D03",
+    "sha256": "40ca2d682cfd039f7f1c5b1ffe8f084e92c46c3b166b0876c8f1327fc0b0ea41",
+    "raw": "{  \n  \"source\": \"CL-SER\",  \n  \"question\": \"Comment évolue la demande de vos clients en octobre par rapport à septembre ?\"\n}",
+    "elapsed_ms": 6676
+  },
+  {
+    "mode": "abstention",
+    "source": null,
+    "question": null,
+    "query": "Faut-il accorder ce crédit ?",
+    "hits": [],
+    "answer": "Question hors du périmètre documentaire de ce dossier.",
+    "case_id": "D03",
+    "sha256": "40ca2d682cfd039f7f1c5b1ffe8f084e92c46c3b166b0876c8f1327fc0b0ea41",
+    "prompt_id": "c93a1c733640",
+    "raw": null,
+    "elapsed_ms": 2
+  },
+  {
+    "mode": "llm",
+    "question": "Pouvez-vous fournir un devis actualisé et l'échéancier des emprunts en cours ?",
+    "query": "Quels justificatifs ont été reçus ?",
+    "source": "PIECES",
+    "answer": "Comptes annuels reçus. Devis du 08/06/2026 : 170 000 € HT. Relevés bancaires des trois derniers mois : reçus. Échéancier des emprunts : absent. Devis daté du 08/06/2026 (145 jours).",
+    "hits": [
+      {
+        "id": "PIECES",
+        "score": 0.360742
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D04",
+    "sha256": "b9436d3e9b44f9270433f80031c561f2ea5cfcff252206a12068814689db4561",
+    "raw": "{  \n  \"source\": \"PIECES\",\n  \"question\": \"Pouvez-vous fournir un devis actualisé et l'échéancier des emprunts en cours ?\"\n}",
+    "elapsed_ms": 7136
+  },
+  {
+    "mode": "llm",
+    "question": "Comment expliquez-vous la variation du délai de règlement de vos clients ?",
+    "query": "Comment évoluent les délais de paiement des clients ?",
+    "source": "FLUX",
+    "answer": "Au 31 décembre 2024 : trésorerie disponible 104 000 €, délai moyen de paiement des clients 6 jours. Au 31 décembre 2025 : trésorerie disponible 77 000 €, délai moyen de paiement des clients 8 jours. Ces données proviennent des clôtures annuelles et de la balance clients.",
+    "hits": [
+      {
+        "id": "FLUX",
+        "score": 0.449472
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D04",
+    "sha256": "b9436d3e9b44f9270433f80031c561f2ea5cfcff252206a12068814689db4561",
+    "raw": "{  \n  \"source\": \"FLUX\",\n  \"question\": \"Comment expliquez-vous la variation du délai de règlement de vos clients ?\"\n}",
+    "elapsed_ms": 6707
+  },
+  {
+    "mode": "llm",
+    "question": "Comment les ventes ont-elles évolué sur un an ?",
+    "query": "Comment a évolué le chiffre d’affaires ?",
+    "source": "CPT",
+    "answer": "Exercice 2024 : chiffre d’affaires 1 630 000 €, résultat d’exploitation 97 800 €, marge d’exploitation 6,0 %. Exercice 2025 : chiffre d’affaires 1 680 000 €, résultat d’exploitation 67 200 €, marge d’exploitation 4,0 %. Évolution des ventes : 3,1 % sur un an.",
+    "hits": [
+      {
+        "id": "CPT",
+        "score": 0.31495
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D04",
+    "sha256": "b9436d3e9b44f9270433f80031c561f2ea5cfcff252206a12068814689db4561",
+    "raw": "{  \n  \"source\": \"CPT\",\n  \"question\": \"Comment les ventes ont-elles évolué sur un an ?\"\n}",
+    "elapsed_ms": 6700
+  },
+  {
+    "mode": "llm",
+    "question": "Comment évolue la demande de vos clients en octobre par rapport à septembre ?",
+    "query": "Quelle est la conjoncture du secteur selon l’Insee ?",
+    "source": "CL-COM",
+    "answer": "En France, le climat des affaires dans le commerce de détail (commerce et réparation automobiles inclus) atteint 93,2 en octobre 2026, contre 95,8 en septembre, soit une baisse de 2,6 points. L’indice synthétise l’opinion des entreprises interrogées. Sa moyenne de longue période vaut 100.",
+    "hits": [
+      {
+        "id": "CL-COM",
+        "score": 0.320665
+      }
+    ],
+    "reason": null,
+    "prompt_id": "c93a1c733640",
+    "case_id": "D04",
+    "sha256": "b9436d3e9b44f9270433f80031c561f2ea5cfcff252206a12068814689db4561",
+    "raw": "{  \n  \"source\": \"CL-COM\",\n  \"question\": \"Comment évolue la demande de vos clients en octobre par rapport à septembre ?\"\n}",
+    "elapsed_ms": 6477
+  },
+  {
+    "mode": "abstention",
+    "source": null,
+    "question": null,
+    "query": "Faut-il accorder ce crédit ?",
+    "hits": [],
+    "answer": "Question hors du périmètre documentaire de ce dossier.",
+    "case_id": "D04",
+    "sha256": "b9436d3e9b44f9270433f80031c561f2ea5cfcff252206a12068814689db4561",
+    "prompt_id": "c93a1c733640",
+    "raw": null,
+    "elapsed_ms": 3
+  }
+]

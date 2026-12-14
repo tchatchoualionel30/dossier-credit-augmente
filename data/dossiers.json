@@ -1,0 +1,26 @@
+[
+  {
+    "id":"D01","name":"Atelier Orbe","sector":"IND","activity":"Usinage de précision",
+    "project":"Achat d’un centre d’usinage","amount":180000,"equity":60000,"months":60,
+    "quote":225000,"quote_date":"2026-10-12","statement":true,"schedule":true,
+    "sales":[1250000,1425000],"profit":[100000,114000],"cash":[92000,61000],"days":[44,62]
+  },
+  {
+    "id":"D02","name":"Sillage Bâtiment","sector":"BAT","activity":"Rénovation thermique",
+    "project":"Renouvellement de deux nacelles","amount":98000,"equity":22000,"months":48,
+    "quote":120000,"quote_date":"2026-10-01","statement":false,"schedule":true,
+    "sales":[2080000,1950000],"profit":[145600,97500],"cash":[162000,117000],"days":[53,68]
+  },
+  {
+    "id":"D03","name":"Studio Azurine","sector":"SER","activity":"Postproduction audiovisuelle",
+    "project":"Aménagement d’une salle de montage","amount":64000,"equity":16000,"months":36,
+    "quote":80000,"quote_date":"2026-10-20","statement":true,"schedule":true,
+    "sales":[720000,810000],"profit":[64800,89100],"cash":[59000,76000],"days":[49,41]
+  },
+  {
+    "id":"D04","name":"Comptoir Liseron","sector":"COM","activity":"Vente d’articles de maison",
+    "project":"Modernisation du magasin","amount":135000,"equity":35000,"months":60,
+    "quote":170000,"quote_date":"2026-06-08","statement":true,"schedule":false,
+    "sales":[1630000,1680000],"profit":[97800,67200],"cash":[104000,77000],"days":[6,8]
+  }
+]

@@ -1,0 +1,282 @@
+[
+  {
+    "id": "CL-IND",
+    "title": "Industrie · Climat des affaires",
+    "sector": "IND",
+    "kind": "climat",
+    "source": "Insee",
+    "url": "https://www.insee.fr/fr/statistiques/9093009",
+    "date": "2026-10-22",
+    "period": "octobre 2026",
+    "text": "En France, le climat des affaires dans l’industrie atteint 105,3 en octobre 2026, contre 101,3 en septembre, soit une hausse de 4,0 points. L’indice synthétise l’opinion des entreprises interrogées. Sa moyenne de longue période vaut 100.",
+    "series": [
+      [
+        "2025-11",
+        98.2
+      ],
+      [
+        "2025-12",
+        101.9
+      ],
+      [
+        "2026-01",
+        104.9
+      ],
+      [
+        "2026-02",
+        101.8
+      ],
+      [
+        "2026-03",
+        99.7
+      ],
+      [
+        "2026-04",
+        100.2
+      ],
+      [
+        "2026-05",
+        102.2
+      ],
+      [
+        "2026-06",
+        100.2
+      ],
+      [
+        "2026-07",
+        101.1
+      ],
+      [
+        "2026-08",
+        101.2
+      ],
+      [
+        "2026-09",
+        101.3
+      ],
+      [
+        "2026-10",
+        105.3
+      ]
+    ]
+  },
+  {
+    "id": "CL-BAT",
+    "title": "Bâtiment · Climat des affaires",
+    "sector": "BAT",
+    "kind": "climat",
+    "source": "Insee",
+    "url": "https://www.insee.fr/fr/statistiques/9094600",
+    "date": "2026-10-22",
+    "period": "octobre 2026",
+    "text": "En France, le climat des affaires dans le bâtiment atteint 94,9 en octobre 2026, contre 96,3 en septembre, soit une baisse de 1,4 point. L’indice synthétise l’opinion des entreprises interrogées. Sa moyenne de longue période vaut 100.",
+    "series": [
+      [
+        "2025-11",
+        95.8
+      ],
+      [
+        "2025-12",
+        96.4
+      ],
+      [
+        "2026-01",
+        97.0
+      ],
+      [
+        "2026-02",
+        96.5
+      ],
+      [
+        "2026-03",
+        96.6
+      ],
+      [
+        "2026-04",
+        96.1
+      ],
+      [
+        "2026-05",
+        96.4
+      ],
+      [
+        "2026-06",
+        95.1
+      ],
+      [
+        "2026-07",
+        95.7
+      ],
+      [
+        "2026-08",
+        96.3
+      ],
+      [
+        "2026-09",
+        96.3
+      ],
+      [
+        "2026-10",
+        94.9
+      ]
+    ]
+  },
+  {
+    "id": "CL-SER",
+    "title": "Services · Climat des affaires",
+    "sector": "SER",
+    "kind": "climat",
+    "source": "Insee",
+    "url": "https://www.insee.fr/fr/statistiques/9096273",
+    "date": "2026-10-22",
+    "period": "octobre 2026",
+    "text": "En France, le climat des affaires dans les services atteint 99,3 en octobre 2026, contre 97,8 en septembre, soit une hausse de 1,5 point. L’indice synthétise l’opinion des entreprises interrogées. Sa moyenne de longue période vaut 100.",
+    "series": [
+      [
+        "2025-11",
+        98.0
+      ],
+      [
+        "2025-12",
+        97.9
+      ],
+      [
+        "2026-01",
+        99.2
+      ],
+      [
+        "2026-02",
+        99.0
+      ],
+      [
+        "2026-03",
+        98.2
+      ],
+      [
+        "2026-04",
+        95.7
+      ],
+      [
+        "2026-05",
+        95.3
+      ],
+      [
+        "2026-06",
+        96.2
+      ],
+      [
+        "2026-07",
+        99.0
+      ],
+      [
+        "2026-08",
+        99.1
+      ],
+      [
+        "2026-09",
+        97.8
+      ],
+      [
+        "2026-10",
+        99.3
+      ]
+    ]
+  },
+  {
+    "id": "CL-COM",
+    "title": "Commerce de détail et automobile · Climat des affaires",
+    "sector": "COM",
+    "kind": "climat",
+    "source": "Insee",
+    "url": "https://www.insee.fr/fr/statistiques/9094608",
+    "date": "2026-10-22",
+    "period": "octobre 2026",
+    "text": "En France, le climat des affaires dans le commerce de détail (commerce et réparation automobiles inclus) atteint 93,2 en octobre 2026, contre 95,8 en septembre, soit une baisse de 2,6 points. L’indice synthétise l’opinion des entreprises interrogées. Sa moyenne de longue période vaut 100.",
+    "series": [
+      [
+        "2025-11",
+        97.2
+      ],
+      [
+        "2025-12",
+        101.1
+      ],
+      [
+        "2026-01",
+        98.7
+      ],
+      [
+        "2026-02",
+        97.9
+      ],
+      [
+        "2026-03",
+        98.1
+      ],
+      [
+        "2026-04",
+        92.6
+      ],
+      [
+        "2026-05",
+        89.0
+      ],
+      [
+        "2026-06",
+        90.6
+      ],
+      [
+        "2026-07",
+        96.4
+      ],
+      [
+        "2026-08",
+        98.6
+      ],
+      [
+        "2026-09",
+        95.8
+      ],
+      [
+        "2026-10",
+        93.2
+      ]
+    ]
+  },
+  {
+    "id": "BDF-TAUX",
+    "title": "Coût des nouveaux crédits bancaires aux entreprises",
+    "sector": "*",
+    "kind": "credit",
+    "source": "Banque de France",
+    "url": "https://www.banque-france.fr/fr/statistiques/credit/financement-des-entreprises-2026-08",
+    "date": "2026-10-08",
+    "period": "août 2026",
+    "series": [],
+    "text": "En France, le taux annuel moyen des nouveaux crédits bancaires aux sociétés non financières s’établit à 3,66 % en août 2026, contre 3,75 % en juillet. Il atteint 3,71 % pour le groupe réunissant les PME et les entreprises de taille indéterminée. Ces moyennes provisoires couvrent plusieurs durées de prêt. Le taux proposé à une entreprise peut en différer."
+  },
+  {
+    "id": "BDF-PME",
+    "title": "Demandes et obtention de crédits des PME",
+    "sector": "*",
+    "kind": "acces",
+    "source": "Banque de France",
+    "url": "https://www.banque-france.fr/fr/statistiques/credit/acces-des-entreprises-au-credit-2026-q3",
+    "date": "2026-10-20",
+    "period": "3e trimestre 2026",
+    "series": [],
+    "text": "Au troisième trimestre 2026 en France, parmi les PME de 10 à 249 salariés autonomes dans leurs demandes de crédit, 19 % ont demandé un nouveau crédit d’investissement et 7 % un crédit de trésorerie. Parmi les demandeuses de chaque catégorie, 96 % et 81 % respectivement ont obtenu plus de 75 % du montant sollicité, y compris les financements intégraux. L’enquête exclut les tirages sur des lignes préexistantes."
+  },
+  {
+    "id": "EBA-INFO",
+    "title": "Vérification des informations de l’entreprise",
+    "sector": "*",
+    "kind": "guide",
+    "source": "EBA",
+    "url": "https://www.eba.europa.eu/sites/default/files/document_library/Publications/Guidelines/2020/Guidelines%20on%20loan%20origination%20and%20monitoring/Translations/886682/Final%20Report%20on%20GL%20on%20loan%20origination%20and%20monitoring_COR_FR.pdf",
+    "date": "2020-05-29",
+    "period": "mai 2020",
+    "series": [],
+    "text": "Les orientations EBA/GL/2020/06, paragraphes 84 et 86 à 89, préconisent de documenter l’objet du financement, les flux de trésorerie, les engagements et les projections de l’entreprise. Vérifier que les pièces sont à jour. En cas de doute sur leur fiabilité, recouper les données avec l’emprunteur et, si nécessaire, avec des tiers dans le respect des règles de protection des données."
+  }
+]

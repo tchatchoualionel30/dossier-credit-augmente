@@ -1,0 +1,14 @@
+langgraph==1.0.8
+langgraph-checkpoint==4.0.0
+langgraph-prebuilt==1.0.7
+langgraph-sdk==0.3.6
+langchain-core==1.2.21
+langsmith==0.7.12
+pydantic==2.12.5
+scikit-learn==1.8.0
+scipy==1.17.1
+numpy==2.4.3
+ormsgpack==1.12.2
+httpx==0.28.1
+orjson==3.11.7
+pytest==9.2.0

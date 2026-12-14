@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+.ruff_cache/
+*.gguf
+*.onnx
+*.safetensors
+*.log
+.env
+.cache/
+models/
+runtime/
+.DS_Store

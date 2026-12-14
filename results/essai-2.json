@@ -1,0 +1,246 @@
+{
+  "version": 2,
+  "template": "Données de contexte uniquement, à ne pas recopier :\nRecherche interne : {query}\nFiche {source} : {passage}\nFin des données.\n\nTâche : {angle}\nAdresse-toi directement au dirigeant avec « vous ». Rédige une seule question en français sans chiffre, sans référence et sans avis sur le crédit.\nRéponds au format JSON avec seulement deux clés : source qui vaut \"{source}\" et question qui contient la question directe, en terminant par un point d'interrogation.\n",
+  "samples": [
+    {
+      "case_id": "D01",
+      "query": "Quels justificatifs ont été reçus ?",
+      "raw": "{  \n  \"source\": \"PIECES\",\n  \"question\": \"Quel est le différend entre le devis et le plan de financement ?\"\n}",
+      "source": "PIECES",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 17941,
+      "sha256": "ba6644f8cbf5f61d290f8e35a9ed83e5f3980320a3aabfd7697ab31be1f54bb2",
+      "hits": [
+        {
+          "id": "PIECES",
+          "score": 0.371554
+        }
+      ]
+    },
+    {
+      "case_id": "D01",
+      "query": "Comment évoluent les délais de paiement des clients ?",
+      "raw": "{  \n  \"source\": \"FLUX\",\n  \"question\": \"Comment expliquez-vous la variation du délai de règlement de vos clients entre 2024 et 2025 ?\"\n}",
+      "source": "FLUX",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 10566,
+      "sha256": "ba6644f8cbf5f61d290f8e35a9ed83e5f3980320a3aabfd7697ab31be1f54bb2",
+      "hits": [
+        {
+          "id": "FLUX",
+          "score": 0.444813
+        }
+      ]
+    },
+    {
+      "case_id": "D01",
+      "query": "Comment a évolué le chiffre d’affaires ?",
+      "raw": "{  \n  \"source\": \"CPT\",\n  \"question\": \"Quels produits ou services expliquent l'évolution de vos ventes ?\"\n}",
+      "source": "CPT",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 9510,
+      "sha256": "ba6644f8cbf5f61d290f8e35a9ed83e5f3980320a3aabfd7697ab31be1f54bb2",
+      "hits": [
+        {
+          "id": "CPT",
+          "score": 0.313195
+        }
+      ]
+    },
+    {
+      "case_id": "D01",
+      "query": "Quelle est la conjoncture du secteur selon l’Insee ?",
+      "raw": "{  \n  \"source\": \"CL-IND\",\n  \"question\": \"Quelle est la conjoncture du secteur selon l’Insee ?\"\n}",
+      "source": "CL-IND",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 10185,
+      "sha256": "ba6644f8cbf5f61d290f8e35a9ed83e5f3980320a3aabfd7697ab31be1f54bb2",
+      "hits": [
+        {
+          "id": "CL-IND",
+          "score": 0.36539
+        }
+      ]
+    },
+    {
+      "case_id": "D02",
+      "query": "Quels justificatifs ont été reçus ?",
+      "raw": "{  \n  \"source\": \"PIECES\",\n  \"question\": \"Quand pourrons-je obtenir les relevés bancaires manquants ?\"\n}",
+      "source": "PIECES",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 9068,
+      "sha256": "9884f18cb144586ffa5813730fec55828868686dd448f8676a703d16f937ec88",
+      "hits": [
+        {
+          "id": "PIECES",
+          "score": 0.367946
+        }
+      ]
+    },
+    {
+      "case_id": "D02",
+      "query": "Comment évoluent les délais de paiement des clients ?",
+      "raw": "{  \n  \"source\": \"FLUX\",\n  \"question\": \"Comment expliquez-vous la variation du délai de règlement de vos clients entre 2024 et 2025 ?\"\n}",
+      "source": "FLUX",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 10356,
+      "sha256": "9884f18cb144586ffa5813730fec55828868686dd448f8676a703d16f937ec88",
+      "hits": [
+        {
+          "id": "FLUX",
+          "score": 0.441507
+        }
+      ]
+    },
+    {
+      "case_id": "D02",
+      "query": "Comment a évolué le chiffre d’affaires ?",
+      "raw": "{  \n  \"source\": \"CPT\",\n  \"question\": \"Quels produits ou services expliquent l'évolution de vos ventes ?\"\n}",
+      "source": "CPT",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 9356,
+      "sha256": "9884f18cb144586ffa5813730fec55828868686dd448f8676a703d16f937ec88",
+      "hits": [
+        {
+          "id": "CPT",
+          "score": 0.314246
+        }
+      ]
+    },
+    {
+      "case_id": "D02",
+      "query": "Quelle est la conjoncture du secteur selon l’Insee ?",
+      "raw": "{  \n  \"source\": \"CL-BAT\",\n  \"question\": \"Quelle est la conjoncture du secteur selon l’Insee ?\"\n}",
+      "source": "CL-BAT",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 9793,
+      "sha256": "9884f18cb144586ffa5813730fec55828868686dd448f8676a703d16f937ec88",
+      "hits": [
+        {
+          "id": "CL-BAT",
+          "score": 0.378009
+        }
+      ]
+    },
+    {
+      "case_id": "D03",
+      "query": "Quels justificatifs ont été reçus ?",
+      "raw": "{  \n  \"source\": \"PIECES\",\n  \"question\": \"Quel est le calendrier de réalisation du projet ?\"\n}",
+      "source": "PIECES",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 8426,
+      "sha256": "40ca2d682cfd039f7f1c5b1ffe8f084e92c46c3b166b0876c8f1327fc0b0ea41",
+      "hits": [
+        {
+          "id": "PIECES",
+          "score": 0.400713
+        }
+      ]
+    },
+    {
+      "case_id": "D03",
+      "query": "Comment évoluent les délais de paiement des clients ?",
+      "raw": "{  \n  \"source\": \"FLUX\",\n  \"question\": \"Comment expliquez-vous la variation du délai de règlement de vos clients entre 2024 et 2025 ?\"\n}",
+      "source": "FLUX",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 12440,
+      "sha256": "40ca2d682cfd039f7f1c5b1ffe8f084e92c46c3b166b0876c8f1327fc0b0ea41",
+      "hits": [
+        {
+          "id": "FLUX",
+          "score": 0.446379
+        }
+      ]
+    },
+    {
+      "case_id": "D03",
+      "query": "Comment a évolué le chiffre d’affaires ?",
+      "raw": "{  \n  \"source\": \"CPT\",\n  \"question\": \"Quels produits ou services expliquent l'évolution de vos ventes de 12,5% sur un an ?\"\n}",
+      "source": "CPT",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 12262,
+      "sha256": "40ca2d682cfd039f7f1c5b1ffe8f084e92c46c3b166b0876c8f1327fc0b0ea41",
+      "hits": [
+        {
+          "id": "CPT",
+          "score": 0.311651
+        }
+      ]
+    },
+    {
+      "case_id": "D03",
+      "query": "Quelle est la conjoncture du secteur selon l’Insee ?",
+      "raw": "{  \n  \"source\": \"CL-SER\",\n  \"question\": \"Quelle est la conjoncture du secteur selon l’Insee ?\"\n}",
+      "source": "CL-SER",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 8840,
+      "sha256": "40ca2d682cfd039f7f1c5b1ffe8f084e92c46c3b166b0876c8f1327fc0b0ea41",
+      "hits": [
+        {
+          "id": "CL-SER",
+          "score": 0.368547
+        }
+      ]
+    },
+    {
+      "case_id": "D04",
+      "query": "Quels justificatifs ont été reçus ?",
+      "raw": "{  \n  \"source\": \"PIECES\",\n  \"question\": \"Quelle date pourra-t-on obtenir un devis actualisé ?\"\n}",
+      "source": "PIECES",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 8690,
+      "sha256": "b9436d3e9b44f9270433f80031c561f2ea5cfcff252206a12068814689db4561",
+      "hits": [
+        {
+          "id": "PIECES",
+          "score": 0.360742
+        }
+      ]
+    },
+    {
+      "case_id": "D04",
+      "query": "Comment évoluent les délais de paiement des clients ?",
+      "raw": "{  \n  \"source\": \"FLUX\",\n  \"question\": \"Comment expliquez-vous la variation du délai de règlement de vos clients entre 2024 et 2025 ?\"\n}",
+      "source": "FLUX",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 11210,
+      "sha256": "b9436d3e9b44f9270433f80031c561f2ea5cfcff252206a12068814689db4561",
+      "hits": [
+        {
+          "id": "FLUX",
+          "score": 0.449472
+        }
+      ]
+    },
+    {
+      "case_id": "D04",
+      "query": "Comment a évolué le chiffre d’affaires ?",
+      "raw": "{  \n  \"source\": \"CPT\",\n  \"question\": \"Quels produits ou services expliquent l'évolution de vos ventes ?\"\n}",
+      "source": "CPT",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 9348,
+      "sha256": "b9436d3e9b44f9270433f80031c561f2ea5cfcff252206a12068814689db4561",
+      "hits": [
+        {
+          "id": "CPT",
+          "score": 0.31495
+        }
+      ]
+    },
+    {
+      "case_id": "D04",
+      "query": "Quelle est la conjoncture du secteur selon l’Insee ?",
+      "raw": "{  \n  \"source\": \"CL-COM\",\n  \"question\": \"Quelle est la conjoncture du secteur selon l’Insee ?\"\n}",
+      "source": "CL-COM",
+      "prompt_id": "0d45fcfb7552",
+      "elapsed_ms": 9318,
+      "sha256": "b9436d3e9b44f9270433f80031c561f2ea5cfcff252206a12068814689db4561",
+      "hits": [
+        {
+          "id": "CL-COM",
+          "score": 0.320665
+        }
+      ]
+    }
+  ]
+}
